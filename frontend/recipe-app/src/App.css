@@ -1,0 +1,640 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #ddd;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: transparent;
+    top: 0;
+    width: 100%;
+    height: fit-content;
+    padding: 0 1%;
+    position:absolute;
+    z-index: 5000;
+}
+
+.navbar h2 {
+    margin-right: auto;
+    color: white;
+    background-color: ;
+    font-size: 25px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    margin-right: 2%;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin: 0 12px;
+}
+.navbar ul li:hover{
+  scale: 1.1;
+}
+.navbar a {
+    line-height: 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 0px 10px;
+}
+.navbar li a button{
+  border: none;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 5px;
+  padding: 3px 5px;
+}
+.homeimg{
+  width: 100%;
+  height: 100vh;
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.faded-left{
+  background-color: #00000083;
+}
+.heading {
+  font-size: 50px;
+  font-weight: 500;
+  text-align: left;
+  margin-left: 10px;
+  color: #ffffff;
+}
+
+.caption {
+  font-size: 18px;
+  color: #ffffff; 
+  margin-top: 10px; 
+}
+.menu{
+  margin-left: 10px;
+  background-color: #8b0000;
+  border: none;
+  color: #ffffff;
+  padding: 10px 30px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.menu a{
+  text-decoration: none;
+  color: white;
+}
+.menu:hover{
+  scale: 1.1;
+}
+.bg{
+  background-image: url("./images/pexels-ella-olsson-572949-16407771.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.sec{
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  left: 0;
+  height: 735px;
+}
+.container{
+}
+.recipecontainer{
+  height: 125px;
+  background-image: url('.//images/pexels-ella-olsson-572949-1640777.jpg');
+  margin-bottom: 10px;
+}
+.black{
+  height: 125px;
+  background-color: #00000083;
+  text-align: center;
+}
+.black h1{
+  color: white;
+  padding: 60px;
+  font-size: 300%;
+}
+.bgs{
+    background-image: url('images/pexels-ella-olsson-572949-1640777.jpg');
+}
+.wrapper {
+    background-color: #00000021;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.form-box {
+    background-color: #0000009a;
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    height: 500px;
+    overflow: hidden;
+    z-index: 2;
+}
+.login-container {
+    position: absolute;
+    left: 50px;
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    transition: .5s ease-in-out;
+}
+.register-container {
+  left: 50px;
+  position: absolute;
+  width: 480px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.5s ease-in-out;
+}
+
+.top span {
+    color: #fff;
+    font-size: small;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+.top span a {
+    font-weight: 500;
+    color: #fff;
+    margin-left: 5px;
+}
+header {
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+.two-forms {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+.input-field {
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    height: 40px;
+    width: 90%;
+    padding: 0 10px 0 45px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    transition: .2s ease;
+}
+.input-field:hover, .input-field:focus {
+    background: rgba(255, 255, 255, 0.25);
+}
+.input-fieldname {
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  height: 40px;
+  width: 80%;
+  padding: 0 10px 0 45px;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  transition: .2s ease;
+}
+.input-fieldname:hover, .input-fieldname:focus {
+  background: rgba(255, 255, 255, 0.25);
+}
+::-webkit-input-placeholder {
+    color: #fff;
+}
+.input-box i {
+    position: relative;
+    top: -33px;
+    left: 17px;
+    color: #fff;
+    margin: 5px;
+}
+.submit {
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    height: 45px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+.submit:hover {
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 1px 5px 7px 1px rgba(0, 0, 0, 0.2);
+}
+.two-names {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px; /* Adjust the gap as needed */
+}
+.two-col {
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: small;
+    margin-top: 10px;
+}
+.two-col .one {
+    display: flex;
+    gap: 5px;
+}
+.two label a {
+    text-decoration: none;
+    color: #fff;
+}
+.two label a:hover {
+    text-decoration: underline;
+}
+@media only screen and (max-width: 540px) {
+    .wrapper {
+        min-height: 100vh;
+    }
+    .form-box {
+        width: 100%;
+        height: 500px;
+    }
+    .register-container, .login-container {
+        width: 100%;
+        padding: 0 20px;
+    }
+    .register-container .two-forms {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+  .add-button {
+    margin-top: 55%;
+    border: none;
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    width: 100px;
+    height: 100px;
+    margin-left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 400%;
+    border-radius: 100% 100%;
+    transition: transform 0.2s;
+  }
+  
+  .add-button:hover {
+    background-color: black;
+    scale: (1.1);
+  }
+  
+.recipes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .recipe-card {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    width: 300px;
+    height: 350px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .recipe-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .recipe-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+.image-contain{
+}
+  
+.buttons-container {
+  position:absolute;
+  bottom: 105px;
+  right: 10px;
+  display: flex;
+  gap: 5px;
+  z-index: 2;
+}
+
+.icons {
+  background-color: rgba(255, 255, 255, 0.7);
+  border: none;
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icons i {
+  font-size: 18px;
+  color: #333;
+}
+  .recipe-title {
+    padding-top: 10px;
+    font-size: 1.3em;
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    height: 30px;
+    margin-bottom: 0px;
+  }
+  .recipe-title2 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2em;
+    background-color: #8b0000;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 50px;
+  }
+  .modal {
+    position: fixed;
+    top: 53%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    background-color: #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    width: 1200px;
+    height: 600px;
+    overflow-y: auto;
+    z-index: 1000;
+  }
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1001;
+  }
+  
+  .close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+  }
+
+.card-buttons{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.card-buttons button{
+  background: transparent;
+  border: none;
+  font-size:150%
+}
+/* styles.css or your preferred CSS file */
+.success-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+::-webkit-scrollbar{
+  width: 0px;
+}
+.booking-form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  margin-top: 20px;
+  
+}
+.ff label{
+  color: black;
+}
+.booking-form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form-container label {
+  margin-bottom: 5px;
+  
+}
+
+.booking-form-container input[type="text"],
+.booking-form-container input[type="email"],
+.booking-form-container input[type="tel"],
+.booking-form-container input[type="date"],
+.booking-form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.booking-form-container button {
+  margin-left: 10px;
+  width: 100%;
+  margin-right: 0;
+  background-color:rgb(121, 4, 4);
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.booking-form-container button:hover {
+  background-color: #8b0000;
+}
+
+.image-container {
+  position: relative;
+  padding: 20px;
+}
+
+.circle {
+  width: 400px;
+  height: 400px;
+  margin-left: 25%;
+  border-radius: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.title {
+  position: absolute;
+  top: 65%;
+  left: 700px;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #000000;
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 30px;
+  text-align: left;
+}
+
+.column {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.ingredients, .directions, .notes {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #000000;
+  border-bottom: 2px solid #8b0000;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+ul, ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+ul li, ol li {
+  margin-bottom: 10px;
+  font-size: 1em;
+  color: #000000;
+}
+
+.notes {
+  padding-top: 10px;
+  border-top: 2px solid #8b0000;
+}
+
+.notes p {
+  margin: 0;
+  font-size: 1em;
+  color: #8b0000;
+}
+.recipe-details-table{
+  width: 90%;
+  border: 2px solid #8b0000;
+  padding: 10px ;
+  margin-left: 50px;
+}
+.search-sort{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.search-sort input{
+  width: 400px;
+  border: none;
+  padding-left: 10px;
+  font-size: large;
+  margin-right: 20px;
+  border-radius: 5px;
+}
+.search-sort input::placeholder{
+  color: #8b0000;
+}
+.search-sort select{
+  color: #8b0000;
+  border-radius: 5px;
+  border: none;
+  font-size: large;
+  padding-right: 10px;
+}
+.about-us-container {
+  width: 97%;
+  padding: 20px;
+}
+.footer {
+  margin-top: 80px;
+  position: absolute;
+  width: 100%;
+  background-color: #8b0000;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+.bottom-bar {
+  padding: 10px 0;
+}
+
+.bottom-bar p {
+  margin: 0;
+  text-align: center;
+  color: #fff;
+}
+.input-box span{
+  text-align: right;
+  margin-left:83%;
+}
+.icons{
+  z-index: 1001;
+}
